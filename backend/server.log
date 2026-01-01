@@ -1,0 +1,7 @@
+✅ Real expiring carriers API ready (simple version)
+⚠️ Twilio credentials not found - Voice API calling will be disabled
+Server running on port 3001
+Connected to SQLite database
+Database tables initialized
+No stored Outlook credentials found
+No stored Gmail credentials found
